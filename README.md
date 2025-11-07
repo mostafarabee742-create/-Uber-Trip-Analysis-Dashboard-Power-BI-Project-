@@ -1,4 +1,5 @@
 🚗 Uber Trip Analysis Dashboard | Power BI Project
+
 📊 Project Overview
 
 This project analyzes Uber trip data to extract key insights about ride performance, revenue, trip distances, and customer patterns.
